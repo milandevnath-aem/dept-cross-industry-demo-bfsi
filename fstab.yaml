@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p48457-e1275402.adobeaemcloud.com/bin/franklin.delivery/AEMXSC/CrossIndustryDemo/main"
+    url: "https://author-p48457-e1275402.adobeaemcloud.com/bin/franklin.delivery/milandevnath-aem/dept-cross-industry-demo-bfsi/main"
     type: "markup"
     suffix: ".html"

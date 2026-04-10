@@ -1,14 +1,14 @@
 {
   "mappings": [
-    "/content/crossindustrydemo-bfsi/language-masters/en:/",
-    "/content/crossindustrydemo-bfsi/language-masters/en/:/en/",
-    "/content/crossindustrydemo-bfsi/configuration:/.helix/config.json",
-    "/content/crossindustrydemo-bfsi/metadata:/metadata.json",
-    "/content/crossindustrydemo-bfsi/redirects:/redirects.json",
-    "/content/crossindustrydemo-bfsi/placeholders:/placeholders.json"
+    "/content/dept-cross-industry-demo-bfsi/language-masters/en:/",
+    "/content/dept-cross-industry-demo-bfsi/language-masters/en/:/en/",
+    "/content/dept-cross-industry-demo-bfsi/configuration:/.helix/config.json",
+    "/content/dept-cross-industry-demo-bfsi/metadata:/metadata.json",
+    "/content/dept-cross-industry-demo-bfsi/redirects:/redirects.json",
+    "/content/dept-cross-industry-demo-bfsi/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/crossindustrydemo-bfsi/",
-    "/content/dam/crossindustrydemo-bfsi/"
+    "/content/dept-cross-industry-demo-bfsi/",
+    "/content/dam/dept-cross-industry-demo-bfsi/"
   ]
 }
